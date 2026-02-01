@@ -1,0 +1,31 @@
+name: cocktail
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.10.0
+
+dependencies:
+  animations: ^2.1.1
+  cached_network_image: ^3.4.1
+  flutter:
+    sdk: flutter
+  flutter_staggered_grid_view: ^0.7.0
+  get: ^4.7.3
+  glassmorphism: ^3.0.0
+  google_fonts: ^7.0.2
+  http: ^1.6.0
+  path: ^1.9.1
+  sqflite: ^2.4.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/

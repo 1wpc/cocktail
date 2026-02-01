@@ -1,0 +1,262 @@
+{
+  "Absinthe": {
+    "abv": 40,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Aperol": {
+    "abv": 11,
+    "taste": "bitter",
+    "category": "modifier"
+  },
+  "Apricot brandy": {
+    "abv": 40,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Blackberry liqueur": {
+    "abv": 40,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Cachaca": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Calvados": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Campari": {
+    "abv": 25,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Champagne": {
+    "abv": 12,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Cherry liqueur": {
+    "abv": 30,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Coconut milk": {
+    "abv": 0,
+    "taste": "sweet",
+    "category": "soft_drink"
+  },
+  "Coffee liqueur": {
+    "abv": 20,
+    "taste": "bitter",
+    "category": "modifier"
+  },
+  "Cognac": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Cola": {
+    "abv": 0,
+    "taste": "bitter",
+    "category": "soft_drink"
+  },
+  "Cranberry juice": {
+    "abv": 0,
+    "taste": "sour",
+    "category": "soft_drink"
+  },
+  "Cream": {
+    "abv": 0,
+    "taste": "sweet",
+    "category": "soft_drink"
+  },
+  "Cream liqueur": {
+    "abv": 20,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Créme liqueur": {
+    "abv": 20,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Dark rum": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "DiSaronno": {
+    "abv": 28,
+    "taste": null,
+    "category": "modifier"
+  },
+  "DOM Bénédictine": {
+    "abv": 40,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Drambuie": {
+    "abv": 40,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Dry White Wine": {
+    "abv": 12,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Egg yolk": {
+    "abv": 0,
+    "taste": null,
+    "category": "additive"
+  },
+  "Galliano": {
+    "abv": 30,
+    "taste": "sweet",
+    "category": "modifier"
+  },
+  "Gin": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Ginger Ale": {
+    "abv": 0,
+    "taste": null,
+    "category": "soft_drink"
+  },
+  "Ginger beer": {
+    "abv": 5,
+    "taste": "sweet",
+    "category": "soft_drink"
+  },
+  "Grapefruit juice": {
+    "abv": 0,
+    "taste": "sour",
+    "category": "soft_drink"
+  },
+  "Hot coffee": {
+    "abv": 0,
+    "taste": "bitter",
+    "category": "soft_drink"
+  },
+  "Kirsch": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Lemon juice": {
+    "abv": 0,
+    "taste": "sour",
+    "category": "additive"
+  },
+  "Lillet Blonde": {
+    "abv": 15,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Lime juice": {
+    "abv": 0,
+    "taste": "sour",
+    "category": "additive"
+  },
+  "Olive juice": {
+    "abv": 0,
+    "taste": "sour",
+    "category": "additive"
+  },
+  "Orange Bitters": {
+    "abv": 40,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Orange juice": {
+    "abv": 0,
+    "taste": "sweet",
+    "category": "soft_drink"
+  },
+  "Peach puree": {
+    "abv": 0,
+    "taste": "sweet",
+    "category": "soft_drink"
+  },
+  "Peach schnapps": {
+    "abv": 40,
+    "taste": "sweet",
+    "category": "modifier"
+  },
+  "Pineapple juice": {
+    "abv": 0,
+    "taste": "sweet",
+    "category": "soft_drink"
+  },
+  "Pisco": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Prosecco": {
+    "abv": 12,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Raspberry liqueur": {
+    "abv": 20,
+    "taste": "sweet",
+    "category": "modifier"
+  },
+  "Red Port": {
+    "abv": 20,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Soda water": {
+    "abv": 0,
+    "taste": null,
+    "category": "soft_drink"
+  },
+  "Syrup": {
+    "abv": 0,
+    "taste": "sweet",
+    "category": "additive"
+  },
+  "Tequila": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Tomato juice": {
+    "abv": 0,
+    "taste": "salty",
+    "category": "soft_drink"
+  },
+  "Triple Sec": {
+    "abv": 40,
+    "taste": "sweet",
+    "category": "modifier"
+  },
+  "Vermouth": {
+    "abv": 17,
+    "taste": null,
+    "category": "modifier"
+  },
+  "Vodka": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "Whiskey": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  },
+  "White rum": {
+    "abv": 40,
+    "taste": null,
+    "category": "base_spirit"
+  }
+}
